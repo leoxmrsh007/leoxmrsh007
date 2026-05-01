@@ -58,7 +58,47 @@
 Erich Fromm《爱的艺术》互动阅读平台，含笔记系统与讨论区
 
 ### 🎋 周易学习平台
+[![Stars](https://img.shields.io/github/stars/leoxmrsh007/yijing-course?style=social)](https://github.com/leoxmrsh007/yijing-course)
+
 周易学习研究工具（持续开发中）
+
+### 🤖 Claude Code CN
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/leoxmrsh007/claude-code-cn)
+
+> 中文深度优化的 Claude Code 替代方案——AI 驱动的编程代理系统
+
+- 自主任务发现与分派
+- 多 Agent 协作开发
+- 实时进度追踪与自动汇报
+- 197 文件，完整中文生态适配
+- [→ 访问项目](https://github.com/leoxmrsh007/claude-code-cn)（私有仓库）
+
+### 🧠 AI哲学：文明的自我追问
+[![Markdown](https://img.shields.io/badge/Markdown-素材库-brightgreen?style=flat-square)](https://github.com/leoxmrsh007/ai-philosophy-sharing)
+
+> 30万字 AI 哲学专著的文献研究与素材库
+
+- "言具而智生"理论框架
+- 二阶断裂与共螺旋模型
+- 跨中、日、英、韩多语种文献
+- [→ 访问项目](https://github.com/leoxmrsh007/ai-philosophy-sharing)
+
+### 🐱 开发喵 & 🏛️ Agora AI
+[![Status](https://img.shields.io/badge/status-孵化中-yellow?style=flat-square)](https://github.com/leoxmrsh007/kaifamiao)
+
+- **开发喵** — AI 驱动的开发自动化系统（一人即团队）
+- **Agora AI** — 超级西方哲学 AI 平台（与最伟大的思想家对话）
+- [开发喵 →](https://github.com/leoxmrsh007/kaifamiao) · [Agora AI →](https://github.com/leoxmrsh007/Agora-AI)
+
+---
+
+## 📝 学术著作进行中
+
+| 书稿 | 状态 |
+|------|------|
+| **《道与器：AI的中国哲学读法》** | 17章+尾声，初稿完成 ✓ |
+| **《金刚经心法——怎么读？如何用？》** | 32品精读 + 导论 + 运用篇，初稿完成 ✓ |
+| **《AI哲学：文明的自我追问》** | 30万字规划，文献研究阶段 |
 
 ---
 
@@ -68,7 +108,7 @@ Erich Fromm《爱的艺术》互动阅读平台，含笔记系统与讨论区
 编程语言     Python · TypeScript · JavaScript
 Web 框架     Flask · Next.js · FastAPI
 数据库       PostgreSQL · SQLite · JSON
-AI/LLM       OpenAI API · Gemini · 本地模型
+AI/LLM       OpenAI API · Gemini · Hermes Agent · 本地模型
 前端技术     HTML/CSS/JS · Tailwind CSS · Jinja2
 工具链       Git · Docker · Vercel · pre-commit · pytest
 文档         Markdown · OpenAPI/Swagger
@@ -100,10 +140,11 @@ AI/LLM       OpenAI API · Gemini · 本地模型
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-LLM-blue?style=flat-square)
+![Hermes Agent](https://img.shields.io/badge/Hermes-Agent-purple?style=flat-square)
 ![数字人文](https://img.shields.io/badge/Digital-Humanities-orange?style=flat-square)
 
 ---
 
 > *"道可道，非常道。代码亦然。"*
-> 
+>
 > —— 在编程中体悟，在哲学中编码
